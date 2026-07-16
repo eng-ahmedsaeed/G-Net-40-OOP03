@@ -1,0 +1,14 @@
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.AssemblyInfoInputs.cache
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.AssemblyInfo.cs
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.csproj.CoreCompileInputs.cache
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\bin\Debug\net8.0\G-Net-40-OOP03.exe
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\bin\Debug\net8.0\G-Net-40-OOP03.deps.json
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\bin\Debug\net8.0\G-Net-40-OOP03.runtimeconfig.json
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\bin\Debug\net8.0\G-Net-40-OOP03.dll
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\bin\Debug\net8.0\G-Net-40-OOP03.pdb
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.dll
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\refint\G-Net-40-OOP03.dll
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.pdb
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\G-Net-40-OOP03.genruntimeconfig.cache
+D:\Route Fullstack\Backend\Assignment\G-Net-40-OOP03\G-Net-40-OOP03\obj\Debug\net8.0\ref\G-Net-40-OOP03.dll
